@@ -1,0 +1,14 @@
+{
+  "name": "making-stuff",
+  "version": "1.0.0",
+  "description": "A complete guide to building software — from zero to AI-powered applications",
+  "scripts": {
+    "build": "node build-kindle.js"
+  },
+  "keywords": ["programming", "book", "javascript", "ai", "tutorial"],
+  "author": "Josh Perera",
+  "license": "MIT",
+  "dependencies": {
+    "marked": "^15.0.7"
+  }
+}
